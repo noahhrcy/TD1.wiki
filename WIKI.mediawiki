@@ -1,1 +1,4 @@
-== Le Jeu de Mot==
+= Le Jeu de Mot=
+
+== Définition ==
+Un jeu de mot est, comme son nom l'indique un principe qui consiste en la manipulation de mot dans le but d'en faire ressortir un sens caché, une blague, un autre mot ou
